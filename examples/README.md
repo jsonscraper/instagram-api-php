@@ -780,3 +780,18 @@ php examples/endpoints/v3_fbsearch_accounts.php --help
 php examples/endpoints/v3_fbsearch_places.php --help
 ```
 
+## Find Instagram posts and Reels ranked by hashtag relevance
+
+[Open the complete example](endpoints/gql_hashtag_medias.php) · `GET /gql/hashtag/medias`
+
+```sh
+php examples/endpoints/gql_hashtag_medias.php --help
+```
+
+## Search Instagram places by name
+
+[Open the complete example](endpoints/v2_location_search.php) · `GET /v2/location/search`
+
+```sh
+php examples/endpoints/v2_location_search.php --help
+```

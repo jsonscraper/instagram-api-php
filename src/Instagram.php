@@ -52,6 +52,7 @@ final class Instagram extends Client {
     public function v1_search_users(array $params=[]): mixed { return $this->request('/v1/search/users',$params); }
     public function v1_search_music(array $params=[]): mixed { return $this->request('/v1/search/music',$params); }
     public function v1_fbsearch_places(array $params=[]): mixed { return $this->request('/v1/fbsearch/places',$params); }
+    public function v2_location_search(array $params=[]): mixed { return $this->request('/v2/location/search',$params); }
     public function v1_fbsearch_topsearch(array $params=[]): mixed { return $this->request('/v1/fbsearch/topsearch',$params); }
     public function v2_user_by_id(array $params=[]): mixed { return $this->request('/v2/user/by/id',$params); }
     public function v2_user_by_username(array $params=[]): mixed { return $this->request('/v2/user/by/username',$params); }
@@ -79,6 +80,7 @@ final class Instagram extends Client {
     public function v2_track_by_id(array $params=[]): mixed { return $this->request('/v2/track/by/id',$params); }
     public function v2_hashtag_by_name(array $params=[]): mixed { return $this->request('/v2/hashtag/by/name',$params); }
     public function v2_hashtag_medias_top(array $params=[]): mixed { return $this->request('/v2/hashtag/medias/top',$params); }
+    public function gql_hashtag_medias(array $params=[]): mixed { return $this->request('/gql/hashtag/medias',$params); }
     public function v2_hashtag_medias_recent(array $params=[]): mixed { return $this->request('/v2/hashtag/medias/recent',$params); }
     public function v2_highlight_by_id(array $params=[]): mixed { return $this->request('/v2/highlight/by/id',$params); }
     public function v2_search_hashtags(array $params=[]): mixed { return $this->request('/v2/search/hashtags',$params); }
